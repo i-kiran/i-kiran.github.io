@@ -117,12 +117,12 @@ const S=[
  {k:"Denial",n:"denial",c:"--de",m:"Half-knows they're wrong and avoids looking",
   l:"{She} half-suspects {her} answer is wrong but avoids looking: {she} rushes past questions about the shaky step, answers vaguely or tries to move on.",
   s:"Brushes off checking (\u201cit's fine, can we do the next one?\u201d) and gets short",sol:"incorrect"},
- {k:"Taboo",n:"taboo",c:"--ta",m:"Knows the gap but believes they mustn't say it",
+ {k:"Taboo",n:"taboo",c:"--ta",m:"Knows what they don't understand but believes they mustn't say it",
   l:"{She} doesn't understand a basic step but thinks students shouldn't admit that, so {she} never asks; {she} agrees quickly and echoes the teacher's words without being able to use them.",
   s:"\u201cYeah, ok\u201d, repeats the teacher's phrasing, then can't apply it",sol:"incorrect"}];
 const PAIRS=[["UU","Error","UU is missing something. Error is wrong about something."],
  ["Error","Denial","Error believes they're right. Denial partly knows they're wrong and avoids looking."],
- ["KU","Taboo","Both know where the gap is. KU's work visibly hesitates at that step; Taboo covers it with quick agreement."],
+ ["KU","Taboo","Both know which step they don't understand. KU's work visibly hesitates at that step; Taboo covers it with quick agreement."],
  ["Denial","Taboo","Denial avoids looking for their own sake. Taboo follows a rule about what may be said."],
  ["KK","Taboo","Both can say “got it”. Only KK can then explain or use the step."]];
 const PR={She:{She:"She",she:"she",her:"her",her_o:"her",herself:"herself"},He:{She:"He",she:"he",her:"his",her_o:"him",herself:"himself"}};
